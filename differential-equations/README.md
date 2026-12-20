@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-I developed this project after completing my Differential Equations course to explore how differential equations can be applied to a real-world problem involving rainfall, soil saturation, and water removal.
+I developed this project after completing my Differential Equations course to explore how differential equations can be applied to a real-world problem involving rainfall, soil saturation, and water removal. We had recently received a lot of rain on our ranch and the gravel road turned into mud. I imagined a water management system where water was collected in an underground aquifer and then removed via a pump when it reached capacity.
 
 ![Road Conditions](Picture_of_Road.jpg)
 
